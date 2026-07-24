@@ -52,8 +52,11 @@ After install, find **Flowtriq DDoS Detection** in WHM under **Plugins**.
 ## Manual Install
 
 ```sh
-# 1. Install ftagent
-pip3 install ftagent
+# 1. Install ftagent (recommended: one-line install)
+curl -sSL https://flowtriq.com/install.sh | sudo bash
+
+# Or install manually via pip
+pip install ftagent
 
 # 2. Configure (have your API key ready)
 ftagent --setup
