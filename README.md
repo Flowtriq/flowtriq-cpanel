@@ -146,7 +146,7 @@ ls -la /usr/local/cpanel/whostmgr/docroot/cgi/flowtriq/
 
 - Verify the agent is running: `systemctl status ftagent`
 - Check that your API key is correct: `cat /etc/ftagent/config.json`
-- Confirm the server can reach the Flowtriq API: `curl -s https://api.flowtriq.com/health`
+- Confirm the server can reach the Flowtriq API: `curl -s https://flowtriq.com/api/v1/status`
 
 </details>
 
